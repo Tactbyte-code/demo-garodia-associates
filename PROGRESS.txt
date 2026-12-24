@@ -1,0 +1,81 @@
+GARODIA & ASSOCIATES: PROGRESS LOG
+Date: 23 December 2026
+Status: built and tested locally. NOT deployed. Waiting for client answers below.
+
+WHAT WAS CREATED
+- New folder "garodia-redesign". The folder "cagarodia_source" was not edited, renamed or deleted.
+- site/index.html: single responsive page built from the Stitch desktop and mobile export.
+- site/assets/css/styles.css, site/assets/js/main.js (mobile menu).
+- site/index.htm and 8 old page paths (AboutUs, Services, contactus, career, Clients,
+  disclaimer, Usefullinks, Sitemap) now redirect to the matching section.
+- site/VAT/index.htm and site/Local Resources/index.htm: rebuilt in the new style.
+  All documents copied unchanged under their original names and paths.
+- README.md: preview and deployment steps.
+
+CHANGES FROM THE STITCH EXPORT
+1. Hero photo: the export showed another firm's name, "ASTON & GRANT", on the wall. Painted out.
+2. Hero photo alt text no longer says it is the firm's office.
+3. Badge: "Practice Established Since 1976" -> "Professional practice since 1976".
+4. About heading: "Serving Northeast India Since 1976" -> "Professional Practice Since 1976".
+5. About: added "CA B. D. Garodia has been in practice in Guwahati since 1976."
+6. About: added "headed by CA Gaurab Garodia, FCA" (from the old About page).
+7. Contact: added second email gaurab.garodia@gmail.com.
+8. Careers: removed "articleship or professional roles" (not on the old site).
+9. Logo and team photos: the export already held the client's originals. Now saved as local
+   files and compressed. Logo alt text is now "CA India logo".
+10. Tailwind CDN, Google Fonts and icon font replaced with local CSS, fonts and SVG icons.
+11. ICAI, ICSI, ICMAI links use https. Resource cards open the local archive pages.
+12. Office 2 address: added "Assam".
+13. Added: skip link, meta description, favicon (from the old site), Escape closes the menu.
+14. Footer subtitle no longer repeats "Guwahati, Assam" (the address is directly below).
+15. Layout: menu button is used below 1024px; team cards stack between 768px and 1199px.
+16. Not carried over: Flash, guestbook, tracking code, Facebook script.
+
+FILE EXTENSIONS
+All downloaded files were checked by their contents against their extensions.
+No mismatch was found, so nothing was renamed. untitled.jpg has a vague name (it is the
+CA India logo) but it really is a JPEG.
+
+TESTED (local server, Chromium)
+- Widths 320, 390, 768, 1024, 1280, 1440 on all three pages: no horizontal overflow,
+  no broken images, no console errors, no requests to outside servers.
+- Local links and anchors resolve. Desktop navigation and mobile menu work.
+- WhatsApp button: 48px/16px on phones, 56px/24px from 768px.
+NOT TESTED
+- Real phones, Safari, Firefox, the live server, external links, phone/WhatsApp actions.
+- PDF and DOC contents were not reviewed. They are old and may be outdated.
+
+ASK THE CLIENT BEFORE LAUNCH
+A. Email: the old contact page SHOWS gaurab.garodia@gmail.com but its link sends to
+   gaurabgarodia@gmail.com. Do both work? Which is primary?
+B. Is +91 94350 40955 on WhatsApp?
+C. ICAI rules (the firm must decide):
+   - ICAI's 2026 FAQ permits passport style photos of people and event photos. The meeting
+     room photo is neither. Safest: remove it (one marked div in index.html).
+   - ICAI's 2020 website advisory lists "Arrangement of Loans" and "liaisoning with
+     Government offices" as not allowed. Check the wording of "Project Financing & Subsidy"
+     and "Personal Finance".
+   - Check that naming the networked firm Gaurab & Co. is permitted for this network.
+   - The CA India logo is allowed for members and firms; confirm it follows the logo guidelines.
+   Sources:
+   https://ethics.icai.org/uploads/mvaxogto-Compilation-of-FAQs-on-COE-2026-16.10.pdf
+   https://icai.org/post/advisory-website-guidelines-of-the-institute
+D. Old site items not in the approved design: "Investigations" (audit), "Registration of
+   Partnership Firm" (NGO section), past posts and exam ranks of both partners. Add or leave?
+E. One old link was already broken (a second "registration fees" file, _0.pdf). Do they have it?
+F. Permission to use the logo and both photographs, and a final read of all text.
+
+
+24 Dec 2026 - Sorted the extracted files
+- Main website files: garodia-redesign\site (unchanged).
+- New folder "unused-files" (and unused-files.zip): copies of the old website files the new site does not use.
+- cagarodia_source kept as it was. Nothing moved, renamed or deleted.
+
+24 Dec 2026 - .htm to .html
+- Every page in site\ now has an index.html version; menu links point to .html.
+- index.htm files kept only so old bookmarks and search results still open. VAT and Local Resources .htm now redirect.
+- cagarodia_source and unused-files keep their original names.
+
+24 Dec 2026 - Preview setting
+- Added <meta name="robots" content="noindex"> to index.html, VAT\index.html and Local Resources\index.html.
+- REMOVE these three lines at final launch.
