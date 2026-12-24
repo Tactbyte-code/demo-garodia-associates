@@ -2,10 +2,7 @@
 
 Plain HTML, CSS and a small script. No build step, no external libraries, no CDN.
 
-## Preview
-    cd site
-    python -m http.server 8000
-Open http://localhost:8000/
+
 
 ## Folder
 - site/             upload the CONTENTS of this folder to the web root
